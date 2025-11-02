@@ -12,8 +12,6 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.compose.rememberNavController
 import com.samridhi.newproject.navigation.AppNavGraph
 import com.samridhi.newproject.navigation.AppNavigationActions
-import com.samridhi.newproject.navigation.AppScreen
-import com.samridhi.newproject.presentation.edittextscreen.EditTextScreen
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -26,14 +24,14 @@ class MainActivity : ComponentActivity() {
                 modifier = Modifier
                     .fillMaxSize()
             ) {
-                EditTextScreen()
+
             }
         }
     }
 }
 
 @Composable
-fun NoteApp(
+fun BaseComposeApp(
     onNavigationEnd: () -> Unit,
 ) {
     val navController = rememberNavController()
