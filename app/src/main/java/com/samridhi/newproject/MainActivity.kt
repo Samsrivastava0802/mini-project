@@ -13,6 +13,7 @@ import androidx.navigation.compose.rememberNavController
 import com.samridhi.newproject.navigation.AppNavGraph
 import com.samridhi.newproject.navigation.AppNavigationActions
 import com.samridhi.newproject.navigation.AppScreen
+import com.samridhi.newproject.presentation.edittextscreen.EditTextScreen
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -25,11 +26,7 @@ class MainActivity : ComponentActivity() {
                 modifier = Modifier
                     .fillMaxSize()
             ) {
-                NoteApp(
-                    onNavigationEnd = {
-                        finish()
-                    }
-                )
+                EditTextScreen()
             }
         }
     }
@@ -46,7 +43,7 @@ fun NoteApp(
     AppNavGraph(
         navController = navController,
         navActions = navActions,
-        startDestination = AppScreen.OnBoardingScreen.route
+        startDestination = ""
     )
 }
 
